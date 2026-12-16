@@ -27,9 +27,9 @@ déployée depuis le dépôt [`git`](https://github.com/pbastide/MV4AE035).
 
 ## TDs
 
-* [TD1: Régression simple](TD/TD_1.pdf)  [Eléments correction TD1](TD/TD_1_cor.pdf)
-* [TD2: Régression multiple](TD/TD_2.pdf) [Eléments correction TD2](TD/TD_2_cor.pdf)
-* [TD3: Sélection de modèle](TD/TD_3.pdf)  [Eléments correction TD3](TD/TD_3_cor.pdf)
+* [TD1: Régression simple](TD/TD_1.pdf)  [[Eléments correction TD1](TD/TD_1_cor.pdf)]
+* [TD2: Régression multiple](TD/TD_2.pdf) [[Eléments correction TD2](TD/TD_2_cor.pdf)]
+* [TD3: Sélection de modèle](TD/TD_3.pdf)  [[Eléments correction TD3](TD/TD_3_cor.pdf)]
 
 ## TPs
 
